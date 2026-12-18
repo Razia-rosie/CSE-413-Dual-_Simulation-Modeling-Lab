@@ -19,3 +19,6 @@
 6. Executed output matches the figures quoted in the notebook's own conclusion (chi-square p about 0.59, Monte Carlo one-sided p about 0.31, t-test one-sided p about 0.29).
 7. The earlier lab notebooks were not executed or reviewed in detail.
 8. A search for keys, passwords and tokens in the notebooks found none.
+
+## Update (2026-12-18)
+* The dengue notebook was executed and is now saved with its outputs and three graphs, so observation 1 no longer applies. No code was changed.

@@ -56,7 +56,7 @@ Only dengue-positive samples are used (sensitivity = detected / truly diseased).
 | Two-sample t-test | Cross-check 2 | Pooled-variance t-test on the 0/1 data, plus a 95% confidence interval for the difference. |
 
 ### Results
-The notebook is stored **without saved outputs**. Running it in a clean environment (numpy 2.0.2, pandas 2.3.3, scipy 1.13.1, matplotlib 3.9.4) gave:
+The notebook is stored **with its saved outputs and graphs**, so they can be viewed directly on GitHub. It was run in a clean environment (numpy 2.0.2, pandas 2.3.3, scipy 1.13.1, matplotlib 3.9.4) and gave:
 
 | Quantity | Value |
 |---|---|
@@ -70,7 +70,7 @@ The notebook is stored **without saved outputs**. Running it in a clean environm
 
 **Conclusion given in the notebook:** all three techniques fail to reject H0. FIA's sensitivity is numerically higher by about 2.5 percentage points, but the difference is not statistically significant. Monte Carlo p-values depend on the random seed and number of trials.
 
-The notebook produces three figures when run: observed vs expected frequencies, the Monte Carlo distribution of gaps, and a bar chart of mean detection rates.
+The notebook contains three figures: observed vs expected frequencies, the Monte Carlo distribution of gaps, and a bar chart of mean detection rates.
 
 ### Limitations (from the notebook)
 * The rows are reconstructed from published summary counts, so the tests are treated as unpaired.
